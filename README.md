@@ -1,5 +1,5 @@
 # 💫 About Me:
-I build AI tools that take over slow, repetitive work.<br>My focus is on Agentic RAG systems, Hybrid Text-to-SQL routers, and NLP pipelines using FastAPI, LangChain, and Pinecone.<br>I have a strong DSA foundation (750+ problems solved) and love building full-stack AI applications from the API to the UI.<br>🤖 **[https://aman-ai-assistant.vercel.app]()**
+I build AI tools that take over slow, repetitive work.<br>My focus is on Agentic RAG systems, Hybrid Text-to-SQL routers, and NLP pipelines using FastAPI, LangChain, and Pinecone.<br>I have a strong DSA foundation (750+ problems solved) and love building full-stack AI applications from the API to the UI.<br>🤖 **[Check out my Live AI Assistant](https://aman-ai-assistant.vercel.app/)**
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aman-puskar) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amanpuskaremg25@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://aman-ai26.vercel.app)
