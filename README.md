@@ -82,7 +82,7 @@
       </a>
     </td>
     <td align="center" width="50%">
-      <h3>📊 Resume Intelligence System</h3>
+      <h3>📊 AI Resume Studio</h3>
       <p>GenAI resume extraction with FAISS vector indexing, Text-to-SQL + RAG routing & RBAC.</p>
       <a href="https://github.com/Aman-Puskar">
         <img src="https://img.shields.io/badge/View_Code-36BCF7?style=for-the-badge&logo=github&logoColor=0f0c29" />
